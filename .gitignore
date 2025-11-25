@@ -1,0 +1,13 @@
+# Entorno Virtual (¡Muy Importante!)
+venv/
+.venv
+
+# Archivos de Python / Django
+__pycache__/
+*.pyc
+*.log
+*.sqlite3 # Si usas la base de datos por defecto de Django
+
+# Archivos generados por las herramientas de CI/CD
+reporte-pruebas.xml # El reporte JUnit que Jenkins lee
+.pytest_cache/
